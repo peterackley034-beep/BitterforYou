@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.thaimyanmar",
+  "appName": "Thai Myanmar Learn",
+  "webDir": "www",
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
