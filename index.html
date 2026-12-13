@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Thai - Myanmar Learn</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>🇹🇭 ထိုင်း - မြန်မာ လေ့လာရေး App</h1>
+    <p>စကားပြော၊ ဆေးရုံ/ရောဂါများ၊ ဝေါဟာရဘဏ်၊ ဗျည်း/သရ၊ ဘာသာပြန်၊ ဉာဏ်စမ်း</p>
+  </header>
+
+  <section id="tab-phrases">
+    <input id="phrase-search" class="search-box" type="search" placeholder="စကားပြော သို့မဟုတ် ရောဂါအမည် ရှာရန်..." />
+    <div class="chips" id="phrase-cats"></div>
+    <div id="phrase-list"></div>
+  </section>
+
+  <section id="tab-vocab" hidden>
+    <input id="vocab-search" class="search-box" type="search" placeholder="ဝေါဟာရ ရှာရန်..." />
+    <div class="chips" id="vocab-cats"></div>
+    <div id="vocab-count" class="count"></div>
+    <div id="vocab-list"></div>
+  </section>
+
+  <section id="tab-alphabet" hidden>
+    <div class="chips">
+      <button class="chip active" id="sub-cons" data-mode="cons">ဗျည်း (พยัญชนะ)</button>
+      <button class="chip" id="sub-vowels" data-mode="vowels">သရ (สระ)</button>
+    </div>
+    <div id="alphabet-list" class="grid-3"></div>
+  </section>
+
+  <section id="tab-translate" hidden>
+    <div class="card">
+      <select id="trans-dir">
+        <option value="my-th">မြန်မာ → ထိုင်း</option>
+        <option value="th-my">ထိုင်း → မြန်မာ</option>
+      </select>
+      <textarea id="trans-input" rows="3" placeholder="ဘာသာပြန်လိုသော စာ ရိုက်ထည့်ပါ..."></textarea>
+      <button class="btn full" id="trans-btn">ဘာသာပြန်မည်</button>
+    </div>
+    <div id="trans-output" class="card" hidden>
+      <div class="thai-line" id="tr-thai"></div>
+      <div class="pron-line" id="tr-pron"></div>
+      <div class="meaning-line" id="tr-meaning"></div>
+      <button class="btn" id="tr-speak">🔊 ထိုင်းအသံ နားထောင်</button>
+    </div>
+  </section>
+
+  <section id="tab-quiz" hidden>
+    <div class="card">
+      <div class="badge">ဉာဏ်စမ်း</div>
+      <div class="thai-line" id="quiz-q"></div>
+      <div class="pron-line" id="quiz-p"></div>
+      <button class="btn" id="quiz-speak">🔊 အသံနားထောင်</button>
+      <div id="quiz-opts"></div>
+      <div id="quiz-res"></div>
+      <button class="btn green" id="quiz-next">နောက်တစ်ပုဒ် →</button>
+    </div>
+  </section>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-tab="phrases"><span class="nav-icon">🗣️</span>စကားပြော</button>
+    <button class="nav-btn" data-tab="vocab"><span class="nav-icon">📚</span>ဝေါဟာရ</button>
+    <button class="nav-btn" data-tab="alphabet"><span class="nav-icon">กข</span>ဗျည်း/သရ</button>
+    <button class="nav-btn" data-tab="translate"><span class="nav-icon">🌐</span>ဘာသာပြန်</button>
+    <button class="nav-btn" data-tab="quiz"><span class="nav-icon">🎯</span>ဉာဏ်စမ်း</button>
+  </nav>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
